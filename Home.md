@@ -16,9 +16,11 @@ Initially, the platform will be a streamlined Reddit-style site, focusing on cor
 
 At this early stage, the aim is to offer an experience comparable to mainstream social platforms while collecting as little user data as possible, keeping privacy and transparency at the forefront. Once a stable foundation is established, additional features will be introduced based on community feedback and developer availability. Longer-term goals include:
 
-- Mobile App Development: Creating mobile-friendly versions to broaden accessibility.
-- User Verification: Implementing a trustworthy system for confirming the identities of reputable organizations and community leaders.
-- Security Enhancements: Continuously refining security features and investigating decentralized hosting solutions to ensure resilience against external interference.
+- Security enhancements & refinements, including decentralized hosting, to ensure resilience against external interference.
+- "Community Notes"-style moderation.
+- Event creation and management within groups.
+- Verification Badges for reputable organizations and community leaders.
+- Mobile versions for Android and iOS.
 
 The exact timeline for each milestone will depend on the availability of contributors and the insights provided by experts in relevant fields. By working together, we can shape a platform rooted in transparency, collaboration, and genuine community engagement.
 

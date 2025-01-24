@@ -24,12 +24,12 @@ At this early stage, the aim is to offer an experience comparable to mainstream 
 
 The exact timeline for each milestone will depend on the availability of contributors and the insights provided by experts in relevant fields. By working together, we can shape a platform rooted in transparency, collaboration, and genuine community engagement.
 
-## Who Are You?
+## Who Am I?
 
 I’m a recent computer science graduate trying to find my footing in an unforgiving job market. I’m also a woman and a U.S. citizen watching the political landscape shift around me with a sense of quiet terror. I don’t claim to have all the answers, and I know my ideas are influenced by my own biases and lived experiences. Still, I’m willing to learn, adapt, and pivot when presented with better information.
 
-As someone who feels things deeply, I’m devastated to see entire lives reduced to a handful of traits and dismissed on that basis. I believe we each have something meaningful and positive to offer the collective human tapestry. Rather than constructing new barriers, we should be focused on dismantling those that prevent us from coexisting peacefully. This conviction is what drives my motivation to explore new possibilities, and to do so with empathy and open-mindedness.
+As someone who feels things deeply, I am devastated by watching entire human lives be reduced to a few characteristics and get rejected outright on that basis. I believe we each have something meaningful and positive to contribute to the tapestry that is our species' existence. Rather than constructing new barriers, we should be focused on dismantling those that prevent us from coexisting peacefully. This conviction is what drives my motivation to explore new possibilities, and to do so with empathy and open-mindedness.
 
-## How Can I Contribute?
+## How Can You Contribute?
 
 Because this project is still in its early planning stages, I’m actively seeking guidance on everything from software architecture and project management to community organizing and union-building strategies. Any suggestions, whether it’s recommending potential collaborators or pointing me toward relevant resources, are greatly appreciated. Once I have a clearer direction, I’ll open the project to community contributions, and may even do so sooner if there’s enough interest and support. Ultimately, I want this to be a collective effort that benefits from the expertise, enthusiasm, and creativity of everyone involved.
